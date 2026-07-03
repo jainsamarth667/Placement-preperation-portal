@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placement Portal — Mock Tests</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-icon">🎯</span>
+        <span class="logo-text">Placement Portal</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-item">
+          <span class="nav-icon">📊</span>
+          Dashboard
+        </a>
+        <a href="resume-checklist.html" class="nav-item">
+          <span class="nav-icon">📄</span>
+          Resume Checklist
+        </a>
+        <a href="dsa-practice.html" class="nav-item">
+          <span class="nav-icon">💻</span>
+          DSA Practice
+        </a>
+        <a href="mock-test.html" class="nav-item active">
+          <span class="nav-icon">📋</span>
+          Mock Test
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-icon">🏢</span>
+          Drives
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-icon">🏆</span>
+          Leaderboard
+        </a>
+      </nav>
+      <button class="btn-logout" id="logoutBtn" type="button">Logout</button>
+    </aside>
+
+    <main class="main">
+      <header class="header">
+        <div>
+          <h1 class="greeting">Mock Tests</h1>
+          <p class="subtitle">Practice full-length tests and track your scores.</p>
+        </div>
+        <div class="header-date" id="currentDate"></div>
+      </header>
+
+      <div class="mock-test-grid">
+        <section class="card mock-summary-card">
+          <div class="mock-summary-stat">
+            <span class="mock-summary-value">12</span>
+            <span class="mock-summary-label">Tests Completed</span>
+          </div>
+          <div class="mock-summary-stat">
+            <span class="mock-summary-value">78%</span>
+            <span class="mock-summary-label">Average Score</span>
+          </div>
+          <div class="mock-summary-stat">
+            <span class="mock-summary-value">4</span>
+            <span class="mock-summary-label">Available Now</span>
+          </div>
+        </section>
+
+        <section class="card mock-list-card">
+          <div class="card-header">
+            <h2>Available Mock Tests</h2>
+            <span class="chart-tag">Full-length practice</span>
+          </div>
+
+          <ul class="mock-test-list">
+            <li class="mock-test-item">
+              <div class="mock-test-info">
+                <span class="mock-test-icon">📝</span>
+                <div>
+                  <h3 class="mock-test-name">Aptitude Mock Test — Set 1</h3>
+                  <p class="mock-test-meta">30 Questions · 45 mins · Quant + LR</p>
+                </div>
+              </div>
+              <div class="mock-test-actions">
+                <span class="mock-test-badge new">New</span>
+                <button class="btn-start-test" type="button">Start Test</button>
+              </div>
+            </li>
+
+            <li class="mock-test-item">
+              <div class="mock-test-info">
+                <span class="mock-test-icon">💻</span>
+                <div>
+                  <h3 class="mock-test-name">Technical Mock Test — DSA</h3>
+                  <p class="mock-test-meta">25 Questions · 60 mins · Arrays, Trees, DP</p>
+                </div>
+              </div>
+              <div class="mock-test-actions">
+                <span class="mock-test-badge">Popular</span>
+                <button class="btn-start-test" type="button">Start Test</button>
+              </div>
+            </li>
+
+            <li class="mock-test-item">
+              <div class="mock-test-info">
+                <span class="mock-test-icon">🗄️</span>
+                <div>
+                  <h3 class="mock-test-name">DBMS &amp; OS Mock Test</h3>
+                  <p class="mock-test-meta">20 Questions · 30 mins · Core CS subjects</p>
+                </div>
+              </div>
+              <div class="mock-test-actions">
+                <button class="btn-start-test" type="button">Start Test</button>
+              </div>
+            </li>
+
+            <li class="mock-test-item">
+              <div class="mock-test-info">
+                <span class="mock-test-icon">🏢</span>
+                <div>
+                  <h3 class="mock-test-name">Company Pattern — Infosys</h3>
+                  <p class="mock-test-meta">40 Questions · 90 mins · Mixed sections</p>
+                </div>
+              </div>
+              <div class="mock-test-actions">
+                <span class="mock-test-badge urgent">Recommended</span>
+                <button class="btn-start-test" type="button">Start Test</button>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="card mock-history-card">
+          <div class="card-header">
+            <h2>Recent Attempts</h2>
+          </div>
+          <ul class="mock-history-list">
+            <li class="mock-history-item">
+              <div>
+                <span class="mock-history-name">Aptitude Mock Test — Set 2</span>
+                <span class="mock-history-date">Yesterday · 42 mins</span>
+              </div>
+              <span class="mock-history-score good">82%</span>
+            </li>
+            <li class="mock-history-item">
+              <div>
+                <span class="mock-history-name">Technical Mock Test — DSA</span>
+                <span class="mock-history-date">3 days ago · 58 mins</span>
+              </div>
+              <span class="mock-history-score avg">68%</span>
+            </li>
+            <li class="mock-history-item">
+              <div>
+                <span class="mock-history-name">Company Pattern — TCS</span>
+                <span class="mock-history-date">1 week ago · 85 mins</span>
+              </div>
+              <span class="mock-history-score good">75%</span>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+  <script src="auth.js"></script>
+  <script src="mock-test.js"></script>
+</body>
+</html>

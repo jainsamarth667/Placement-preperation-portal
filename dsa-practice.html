@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placement Portal — DSA Practice</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-icon">🎯</span>
+        <span class="logo-text">Placement Portal</span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-item">
+          <span class="nav-icon">📊</span>
+          Dashboard
+        </a>
+        <a href="resume-checklist.html" class="nav-item">
+          <span class="nav-icon">📄</span>
+          Resume Checklist
+        </a>
+        <a href="dsa-practice.html" class="nav-item active">
+          <span class="nav-icon">💻</span>
+          DSA Practice
+        </a>
+        <a href="mock-test.html" class="nav-item">
+          <span class="nav-icon">📋</span>
+          Mock Test
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-icon">🏢</span>
+          Drives
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-icon">🏆</span>
+          Leaderboard
+        </a>
+      </nav>
+      <button class="btn-logout" id="logoutBtn" type="button">Logout</button>
+    </aside>
+
+    <main class="main">
+      <header class="header">
+        <div>
+          <h1 class="greeting">DSA Practice</h1>
+          <p class="subtitle">Solve coding problems and improve your data structures &amp; algorithms skills.</p>
+        </div>
+        <div class="header-date" id="currentDate"></div>
+      </header>
+
+      <section class="card dsa-practice-card">
+        <div class="empty-state" id="dsaEmptyState">
+          <span class="empty-state-icon">💻</span>
+          <h2>No question added</h2>
+          <p>There are no DSA questions available yet. Check back later or ask your admin to add problems.</p>
+        </div>
+
+        <ul class="dsa-question-list" id="dsaQuestionList" hidden></ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="dsa-practice.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placement Portal — Admin</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-icon">🛡️</span>
+        <span class="logo-text">Admin Panel</span>
+      </div>
+      <nav class="nav">
+        <a href="admin.html" class="nav-item active">
+          <span class="nav-icon">📊</span>
+          Overview
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-icon">🎓</span>
+          Students
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-icon">🏢</span>
+          Drives
+        </a>
+        <a href="#" class="nav-item">
+          <span class="nav-icon">📝</span>
+          Tests
+        </a>
+      </nav>
+      <button class="btn-logout" id="logoutBtn" type="button">Logout</button>
+    </aside>
+
+    <main class="main">
+      <header class="header">
+        <div>
+          <h1 class="greeting" id="adminGreeting">Hello Admin 👋</h1>
+          <p class="subtitle">Manage placement drives, students, and portal content.</p>
+        </div>
+        <div class="header-date" id="currentDate"></div>
+      </header>
+
+      <div class="admin-grid">
+        <section class="card admin-stat-card">
+          <span class="admin-stat-label">Total Students</span>
+          <span class="admin-stat-value">248</span>
+        </section>
+        <section class="card admin-stat-card">
+          <span class="admin-stat-label">Active Drives</span>
+          <span class="admin-stat-value">6</span>
+        </section>
+        <section class="card admin-stat-card">
+          <span class="admin-stat-label">Tests Created</span>
+          <span class="admin-stat-value">32</span>
+        </section>
+        <section class="card admin-stat-card">
+          <span class="admin-stat-label">Avg. Progress</span>
+          <span class="admin-stat-value">64%</span>
+        </section>
+
+        <section class="card admin-panel-card">
+          <div class="card-header">
+            <h2>Quick Actions</h2>
+          </div>
+          <div class="admin-actions">
+            <button class="admin-action-btn" type="button">+ Add Placement Drive</button>
+            <button class="admin-action-btn" type="button">+ Create Aptitude Test</button>
+            <button class="admin-action-btn" type="button">+ Upload Study Material</button>
+            <button class="admin-action-btn" type="button">View Student Reports</button>
+          </div>
+        </section>
+
+        <section class="card admin-panel-card">
+          <div class="card-header">
+            <h2>Recent Drives</h2>
+          </div>
+          <ul class="drive-list">
+            <li class="drive-item">
+              <div class="drive-company">
+                <div class="company-logo infosys">I</div>
+                <div>
+                  <span class="company-name">Infosys</span>
+                  <span class="drive-role">Software Engineer</span>
+                </div>
+              </div>
+              <span class="drive-deadline urgent">Tomorrow</span>
+            </li>
+            <li class="drive-item">
+              <div class="drive-company">
+                <div class="company-logo tcs">T</div>
+                <div>
+                  <span class="company-name">TCS</span>
+                  <span class="drive-role">System Engineer</span>
+                </div>
+              </div>
+              <span class="drive-deadline">3 Days Left</span>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="auth.js"></script>
+  <script>
+    requireAuth('admin');
+    updateUserGreeting('adminGreeting', 'Admin');
+    initLogoutButton('logoutBtn');
+
+    const dateEl = document.getElementById('currentDate');
+    dateEl.textContent = new Date().toLocaleDateString('en-IN', {
+      weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+    });
+  </script>
+</body>
+</html>

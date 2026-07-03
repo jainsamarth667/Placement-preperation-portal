@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placement Portal — Login</title>
+  <link rel="stylesheet" href="login.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="login-page">
+    <div class="login-brand">
+      <div class="brand-content">
+        <span class="brand-icon">🎯</span>
+        <h1>Placement Portal</h1>
+        <p>Prepare smarter. Track progress. Land your dream job.</p>
+        <ul class="brand-features">
+          <li>📊 Track your preparation progress</li>
+          <li>📝 Daily goals &amp; aptitude practice</li>
+          <li>🏢 Upcoming placement drives</li>
+          <li>🏆 Compete on the leaderboard</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="login-panel">
+      <div class="login-card">
+        <div class="login-header">
+          <h2>Welcome back</h2>
+          <p>Sign in to continue to your account</p>
+        </div>
+
+        <div class="role-tabs" role="tablist">
+          <button type="button" class="role-tab active" data-role="student" role="tab" aria-selected="true">
+            <span class="role-tab-icon">🎓</span>
+            Student
+          </button>
+          <button type="button" class="role-tab" data-role="admin" role="tab" aria-selected="false">
+            <span class="role-tab-icon">🛡️</span>
+            Admin
+          </button>
+        </div>
+
+        <form class="login-form" id="loginForm" novalidate>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              autocomplete="username"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <div class="password-wrap">
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+              />
+              <button type="button" class="toggle-password" id="togglePassword" aria-label="Show password">
+                👁
+              </button>
+            </div>
+          </div>
+
+          <p class="login-hint" id="loginHint">
+            Demo: <strong>student@portal.com</strong> / <strong>student123</strong>
+          </p>
+
+          <p class="login-error" id="loginError" role="alert"></p>
+
+          <button type="submit" class="btn-login" id="loginBtn">Sign in as Student</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
